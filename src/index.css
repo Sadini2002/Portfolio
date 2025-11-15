@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+
+
+:root {
+--bg: #363a3a;
+--card: #0f1720;
+--muted: #9aa4b2;
+}
+
+
+/* Light theme variables (applied when .light class is on html/body) */
+.light {
+--bg: #8ab7d6;
+--card: #165dc7;
+--muted: #4d4e4f;
+
+
+}
+
+
+html, body, #root { height: 100%; }
+body {
+background: var(--bg);
+color: white;
+font-family: 'Poppins', sans-serif;
+
+}
+a:hover {
+  color: rgb(208, 61, 159);
+}
+
+
+/* Utility tweaks */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 1rem; }
+
+
+/* small custom components */
+
+.card { background: var(--card); border-radius: 12px; padding: 1rem; box-shadow: 0 6px 18px rgba(2,6,23,0.6); }
+
+
+/* make links readable in light mode */
+.light a { color: #2109a9; }
+
+
+/* responsive spacing for navbar */
+@media (min-width: 768px) {
+.desktop-only { display: block; }
+}
